@@ -96,11 +96,5 @@ The Power BI dashboard provides:
 
 This project strengthened my understanding of cloud-native data engineering concepts, distributed data processing with Spark, Delta Lake implementation, ETL pipeline design, and business intelligence reporting using Power BI.
 
-## Author
-
-Yashas S
-
-Aspiring Data Engineer | SQL | Python | Azure | Databricks | PySpark | Power BI
-
 Building a complete Data Engineering Portfolio through real-world end-to-end projects.
 
